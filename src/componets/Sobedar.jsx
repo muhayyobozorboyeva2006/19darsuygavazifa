@@ -29,12 +29,12 @@ const Sobedar = () => {
                         {
                             key: '1',
                             icon: <MdOutlineTravelExplore />,
-                            label: <Link to={"/admin/country"}>Country</Link>
+                            label: <Link to={"/admin/actor"}>Aktyorlar</Link>
                         },
                         {
                             key: '2',
                             icon: <BiBuildings />,
-                            label: <Link to={"/admin/cities"}>City</Link>,
+                            label: <Link to={"/admin/category"}>Kategorylar</Link>,
                         },
                         {
                             key: '3',
@@ -61,7 +61,8 @@ const Sobedar = () => {
                     style={{
                         margin: '24px 16px',
                         padding: 24,
-                        minHeight: 280,
+                       height:"80vh",
+                       overflowY:"scroll" , 
                         background: colorBgContainer,
                         borderRadius: borderRadiusLG,
                     }}

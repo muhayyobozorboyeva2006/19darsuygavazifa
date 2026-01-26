@@ -8,11 +8,11 @@ const LoginPages = () => {
 const navigate = useNavigate();
     const onFinish = async(values) => {
        try{
-           let res = await axios.post("https://v1.turbotravel.uz/api/auth/signin" , values , )
-           const token = res?.data?.data?.tokens?.accessToken?.tokens;
+           let res = await axios.post("https://dummyjson.com/auth/login" , values , )
+           const token = res?.data?.data?.tokens?.accessToken?.token;
           localStorage.setItem("token" , token)
           toast.success("Tizimgz muvaffaqiyatli kiridiz") 
-          navigate("/admin/country")
+           navigate("/admin/actor")
        }catch(err){
         console.log(err);
         toast.error("Parol yoki telefon raqam noturi")
@@ -36,8 +36,8 @@ const navigate = useNavigate();
                 </div>
                 <Form.Item 
                     layout="vertical"
-                    label="Phone" 
-                    name="phone_number"
+                    label="Username kiriting" 
+                    name="username"
                     rules={[{ required: true, message: 'Please input your hone!' }]}
                 >
                     <Input />

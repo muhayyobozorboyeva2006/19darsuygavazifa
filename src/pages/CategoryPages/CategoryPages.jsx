@@ -1,8 +1,8 @@
-const CitiesPages = () => {
+const CategoryPages = () => {
     return(
         <>
             <h1>CitiesPages</h1>
         </>
     )
 }
-export default CitiesPages
+export default CategoryPages
